@@ -1,0 +1,15 @@
+{
+  "name": "lamp-trim-lab",
+  "version": "1.0.0",
+  "description": "Drop extra points on a lamp cable",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/boolean-point-on-line": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1"
+  }
+}
